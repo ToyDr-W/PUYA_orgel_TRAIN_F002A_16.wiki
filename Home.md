@@ -62,7 +62,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img width="60%" alt="orgel_SW_F002A_16_TRAIN" src="https://github.com/user-attachments/assets/42c2cba7-bd91-4323-8368-c4bd50d299f5" />
+  （工事中）
   <br>
   <em>▲ orgel_TRAIN_F002A_16 回路図</em>
   <br>
@@ -74,7 +74,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img width="60%" alt="orgel_SW_F002A_16_TRAIN_pb" src="https://github.com/user-attachments/assets/97e8089a-0dd7-4a5f-aa1c-a0a2e4e86616" />
+  （工事中）
   <br>
   <em>▲ 基板レイアウト例（ユニバーサル基板）</em>
   <br>
