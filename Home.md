@@ -111,7 +111,9 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/10/20**: v1.0.1 作業中告知、作業用フォルダ orgel1_4_261018を追加、wiki/Home修正
+- **2026/10/21**: v1.0.3 `orgel1_4_261018/orgel_TRAIN_F002A_16/main.c及びcnf.bat`を改修 ﾋﾟﾝ接を変更
+- **2026/10/21**: v1.0.2 `orgel1_4_261018/apl_SW_TRAIN`を新版用に改修 ADPCM､SPIへのISP書き込みに対応
+- **2026/10/20**: v1.0.1 作業中告知、作業用フォルダ `orgel1_4_261018/`を追加、wiki/Homeのフォルダ構成を修正
 - **2026/10/20**: v1.0.0 （GitHub開始時、安定版） 2026/10/11 ＰＵＹＡ電子オルゴールで鳴り物おもちゃ修理
 
 </details>
