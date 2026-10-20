@@ -10,3 +10,91 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 > ※2026年10月20日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.0_Proto) ページをご参照ください。
 
 
+# 🧸 PUYAマイコン搭載 電子オルゴール基板 (TRAIN_F002A_16)
+
+本プロジェクトは、名張市つつじが丘おもちゃ病院 院長Dr.大泉さま をはじめとする先達の修理事例やノウハウをリサーチし、その成果を共有・発展させる精神に基づき、糸魚川で活動する私（おもちゃクリニックゆりかご 代表ToyDr.わたなべ）の責任で公開しています。
+安価なマイコン **PY32F002A** を使用し、16ksps_8bitレートの音声再生を「おもちゃ修理への応用を目指した」電子オルゴールプロジェクトです。
+各地のおもちゃ病院で活動するドクターの皆様が、技術研修や臨床現場で活用できるよう、回路図・基板レイアウト・ソースコードを公開しています。
+
+---
+
+## 🌟 プロジェクトの概要と特徴
+手ころがしで遊ぶ電車のおもちゃ、基板上のCOB故障に備えて「N700A、JR113系」の音声再現を目指し、マイコン換装による治療選択肢を準備しています。
+<p align="center">
+<img width="40%" alt="250816_113JR (1)" src="https://github.com/user-attachments/assets/ce3e9004-c202-4b84-96a5-e2bf1d72c694" />
+<img width="30%" alt="240909_N700 (1)" src="https://github.com/user-attachments/assets/257988cd-0799-49cd-b67d-ea6baf952c8c" />
+<br>
+</p>
+
+---
+
+## 🛠 仕様・動作パラメーター (技術情報)
+おもちゃの仕様に合わせて、ソースコード内のコメントアウトや設定値を調整して使用します。
+
+- **orgel_SW_F002A_16_TRAIN** : 16ピンPY32F002Aを採用、「N700A、JR113系」の音声データは SPIフラッシュに収録。
+- **音声再生レート**：PWM周期は 21μs、音声再生レートは 16ksps_8bitで高音質。
+- **楽しく遊べる設計**：タクトSW、CdSで光センス、CVDタッチセンス、LEDインターバル点滅をサポート。
+- **省エネ・省コスト**：電力消費効率に優れた BTL=3 出力で電池２本での運用に好適、狭小なおもちゃケースに収まる省スペース設計。
+
+---
+
+## 📂 リポジトリの構成 (格納ファイル案内)
+
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
+
+| フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
+| :---- | :--- | :--- |
+| **orgel1_4_250918** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイルはビルド中に自動インクルードされるファイルあり要注意 | ├── **orgel_SW_F002A_16_TRAIN/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| └── **voice_xxxx/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
+| **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
+| **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
+| **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
+| **orgel.?** | オルゴールエンジン部 | `orgel.h`、`orgel.inc`、`orgel.c` |
+
+---
+
+## 📊 回路図・基板レイアウト・プロトタイプ
+
+### ⚙ 回路図 (Circuit Schematic)
+<p align="center">
+  <img width="60%" alt="orgel_SW_F002A_16_TRAIN" src="https://github.com/user-attachments/assets/42c2cba7-bd91-4323-8368-c4bd50d299f5" />
+  <br>
+  <em>▲ orgel_TRAIN_F002A_16 回路図</em>
+  <br>
+  <br>
+</p>
+
+
+### 🗺 基板レイアウト (PCB Layout)
+
+<p align="center">
+<!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
+  <img width="60%" alt="orgel_SW_F002A_16_TRAIN_pb" src="https://github.com/user-attachments/assets/97e8089a-0dd7-4a5f-aa1c-a0a2e4e86616" />
+  <br>
+  <em>▲ 基板レイアウト例（ユニバーサル基板）</em>
+  <br>
+  <br>
+</p>
+
+
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 本リポジトリの更新情報
+- **2026/10/20**: v1.0.0 （GitHub開始時、安定版） 2026/10/11 ＰＵＹＡ電子オルゴールで鳴り物おもちゃ修理
+
+</details>
+
+---
+
+## 📄 参考文献・リンク
+*※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
+
+- **開発者ブログ**: [PUYA電子オルゴールVer1_4 (初版) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-925.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/487)
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / Fritzing Version 0.9.4
