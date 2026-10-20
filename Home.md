@@ -23,8 +23,9 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 ## 🌟 プロジェクトの概要と特徴
 手ころがしで遊ぶ電車のおもちゃ、基板上のCOB故障に備えて「N700A、JR113系」の音声再現を目指し、マイコン換装による治療選択肢を準備しています。
 <p align="center">
-<img width="40%" alt="250816_113JR (1)" src="https://github.com/user-attachments/assets/ce3e9004-c202-4b84-96a5-e2bf1d72c694" />
-<img width="30%" alt="240909_N700 (1)" src="https://github.com/user-attachments/assets/257988cd-0799-49cd-b67d-ea6baf952c8c" />
+<img width="32%" alt="250816_113JR (1)" src="https://github.com/user-attachments/assets/ce3e9004-c202-4b84-96a5-e2bf1d72c694" />
+<img width="32%" alt="250816_113JR (5)" src="https://github.com/user-attachments/assets/32bb2603-4c4b-4114-8daf-812f27c06ab3" />
+<img width="24%" alt="240909_N700 (1)" src="https://github.com/user-attachments/assets/257988cd-0799-49cd-b67d-ea6baf952c8c" />
 <br>
 </p>
 
@@ -47,9 +48,9 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
 | **orgel1_4_261018** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（新）、共通ファイルはビルド中に自動インクルードされるファイルあり要注意   |
-| ├── **tool_ISP_SPIFLASH** | SPIへのISP書き込みツール | `BAT/` `hexsend/`、等と出力（Release） |
 | ├── **orgel_TRAIN_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境（新） | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| ├── **tool_ISP_SPIFLASH** | SPIへのISP書き込みツール | `BAT/` `hexsend/`、等と出力（Release） |
 | └── **tool_voice/** | 音声データの変換・処理用ツール群 | `ctxt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
 | └── **voice_xxxx/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
 | **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
