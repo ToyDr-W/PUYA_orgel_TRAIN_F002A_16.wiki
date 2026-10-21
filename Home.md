@@ -82,7 +82,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
   <br>
 <img width="60%" alt="orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/f4fe9f82-0392-448e-a13a-1b33c8f4858d" />
   <br>
-  <em>▲ 基板レイアウト裏面（ **GNDメッシュパターン** 付き ）</em>
+  <em>▲ 基板レイアウト裏面（ **メッシュGND** 仕様 ）</em>
   <br>
   <br>
 </p>
