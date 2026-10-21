@@ -1,11 +1,5 @@
 Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
-> ⚙️ **Under Construction / 回路図・基板改訂中**
-> 
-
-> ⚠️ **【重要】ただいまアップデート作業中です（工事中）**
-> 
-> 💡 **お知らせ:** 現在、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の最新の更新版（SPIフラッシュのISP書き込み対応など）に倣い、**本リポジトリの回路図および基板レイアウト例の改訂作業を行っています。**当方の作業完了まで今しばらくお待ちください。
 > 
 > ※2026年10月20日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.0_Proto) ページをご参照ください。
 
@@ -69,7 +63,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  （工事中）
+<img width="60%" alt="orgel_TRAIN_F002A_16" src="https://github.com/user-attachments/assets/0a1d22c6-4ec3-4354-a55d-1adf4d9378ed" />
   <br>
   <em>▲ orgel_TRAIN_F002A_16 回路図</em>
   <br>
@@ -81,12 +75,12 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  （工事中）
+<img width="60%" alt="orgel_TRAIN_F002A_16 (0)" src="https://github.com/user-attachments/assets/edd8da96-2b5e-407b-bdbd-0f2f3da7859f" />
   <br>
   <em>▲ 基板レイアウト例（上 EasyEDA画面 / 下 3Dイメージ）</em>
   <br>
   <br>
-（工事中）
+<img width="60%" alt="orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/f4fe9f82-0392-448e-a13a-1b33c8f4858d" />
   <br>
   <em>▲ 基板レイアウト裏面（ 手動で **GNDメッシュパターン** を追加 ）</em>
   <br>
@@ -100,6 +94,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/10/21**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 作業中案内を削除
 - **2026/10/21**: v1.0.3 `orgel1_4_261018/orgel_TRAIN_F002A_16/main.c及びcnf.bat`を改修 ピン割り当て変更
 - **2026/10/21**: v1.0.2 `orgel1_4_261018/apl_SW_TRAIN`を新版用に改修 ADPCM､SPIへのISP書き込みに対応
 - **2026/10/20**: v1.0.1 作業中告知、作業用フォルダ `orgel1_4_261018/`を追加、wiki/Homeのフォルダ構成を修正
