@@ -37,6 +37,23 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 ---
 
+> [!NOTE]
+> ### 📥 最新プロジェクト（開発中の新型プロトタイプ）のダウンロードについて
+> 本プロジェクトは現在、思わぬバグの修正や調整を随時行っている段階のため、まだ正式な「Release（v1.2.0等）」としてのパッケージ公開は行っていません。
+> 2週間ほど運用し、動作が安定したタイミングで **v1.2.0（改版・安定版）** として正式リリースする予定です。
+> 
+> それまでの間、最新の回路図やプログラム一式をお試しになりたい方は、本ページの最上部にある **[Code] ボタン ➔ [Download ZIP]** をクリックして、その時点の最新データを直接ダウンロードしてご利用ください。
+>
+> ---
+>
+> ### 📥 Downloading the Latest Project (New Prototype under development)
+> This project is currently undergoing ongoing bug fixes and adjustments. Therefore, it has not yet been officially published as a "Release" (such as v1.2.0). 
+> We plan to officially release it as **v1.2.0 (Revised/Stable version)** in about two weeks once the operation stabilizes.
+> 
+> In the meantime, if you would like to try the latest circuits and source code, please click the **[Code] button ➔ [Download ZIP]** at the top of this repository page to download the latest files directly.
+
+---
+
 ## 📂 リポジトリの構成 (格納ファイル案内)
 
 本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
