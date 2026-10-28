@@ -106,6 +106,15 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 </p>
 
 
+### 💡 プロトタイプで面実装（SMD）の練習
+1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
+2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+<p align="center">
+<img width="45%" alt="PUYA_orgel_SPI_BTL" src="https://github.com/user-attachments/assets/2c66ab94-3163-4c85-a801-5acd97181404" />
+</p>
+
+---
+
 ## 🔄 改訂履歴 (Change Log)
 
 <details>
