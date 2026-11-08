@@ -133,6 +133,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/11/08**: v1.0.5 外部SPI音源フォルダの統合 「湘南電車」と「新幹線」の音源フォルダを一つに合体統合
 - **2026/10/21**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 作業中案内を削除
 - **2026/10/21**: v1.0.3 `orgel1_4_261018/orgel_TRAIN_F002A_16/main.c及びcnf.bat`を改修 ピン割り当て変更
 - **2026/10/21**: v1.0.2 `orgel1_4_261018/apl_SW_TRAIN`を新版用に改修 ADPCM､SPIへのISP書き込みに対応
