@@ -105,14 +105,14 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/04ee844a-c3e8-42e6-890d-734845b7e6c3" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/308d760f-9f96-4758-bc72-3fd60263dd40" />
   <br>
-<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (2)" src="https://github.com/user-attachments/assets/1c56d5f7-295b-44f7-9325-66b143c270de" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (2)" src="https://github.com/user-attachments/assets/64c2b3f4-e257-4b04-a634-2d136ffdd5fe" />
   <br>
   <em>▲ 基板レイアウト例（上 EasyEDA画面 / 下 3Dイメージ）</em>
   <br>
   <br>
-<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (3)" src="https://github.com/user-attachments/assets/78396b24-f59a-4193-978b-21d1249f52f5" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (3)" src="https://github.com/user-attachments/assets/49ed5fd3-279c-492b-a0e5-5a585840a746" />
   <br>
   <em>▲ 基板レイアウト裏面（ メッシュGNDノイズ対策仕様 ）</em>
   <br>
