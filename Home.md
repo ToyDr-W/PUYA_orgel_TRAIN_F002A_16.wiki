@@ -93,7 +93,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-<img width="60%" alt="orgel_TRAIN_F002A_16" src="https://github.com/user-attachments/assets/0a1d22c6-4ec3-4354-a55d-1adf4d9378ed" />
+<img width="80%" alt="PUYA_orgel_TRAIN_F002A" src="https://github.com/user-attachments/assets/2fc9cfcb-f48d-42a3-a498-2800eca135b2" />
   <br>
   <em>▲ orgel_TRAIN_F002A_16 回路図</em>
   <br>
