@@ -1,9 +1,9 @@
 Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 > 
-> ※2026年10月20日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.0_Proto) ページをご参照ください。
+> ※2026年11月10日以前の改版前回路（前回プロトタイプ基板など）の情報は、こちらの [v1.0.7_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.7_Proto) ページをご参照ください。
 > 
-> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 20, 2026.
+> *Please refer to the [v1.0.7_Proto](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/wiki/v1.0.7_Proto) page for Information regarding the circuit prior to the revision (e.g., from the previous prototype board) on November 10, 2026.
 >
 
 ---
