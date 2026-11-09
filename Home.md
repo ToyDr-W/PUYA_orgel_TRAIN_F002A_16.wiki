@@ -53,14 +53,14 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 > 
 > それまでの間、最新の回路図およびプログラム一式をダウンロードするには、
 > [ここをクリックしてください。 ⬇️](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/archive/refs/heads/main.zip)
-> ダウンロード（32.1MBのZIPファイル）が直ちに開始されます。
+> ダウンロード（34.3MBのZIPファイル）が直ちに開始されます。
 >
 > ---
 >
 > ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
 > This project is currently undergoing final adjustments. We plan to officially release **v1.2.0 (Stable version)** in about two weeks.
 > 
-> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (32.1MB ZIP file) will begin immediately.
+> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/PUYA_orgel_TRAIN_F002A_16/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (34.3MB ZIP file) will begin immediately.
 > 
 
 ---
