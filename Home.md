@@ -105,14 +105,16 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="60%" alt="orgel_TRAIN_F002A_16 (0)" src="https://github.com/user-attachments/assets/edd8da96-2b5e-407b-bdbd-0f2f3da7859f" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/184ab437-0c69-4061-bc1a-40c6b9b40ef2" />
+  <br>
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (2)" src="https://github.com/user-attachments/assets/1c56d5f7-295b-44f7-9325-66b143c270de" />
   <br>
   <em>▲ 基板レイアウト例（上 EasyEDA画面 / 下 3Dイメージ）</em>
   <br>
   <br>
-<img width="60%" alt="orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/f4fe9f82-0392-448e-a13a-1b33c8f4858d" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (3)" src="https://github.com/user-attachments/assets/78396b24-f59a-4193-978b-21d1249f52f5" />
   <br>
-  <em>▲ 基板レイアウト裏面（ メッシュGND仕様 ）</em>
+  <em>▲ 基板レイアウト裏面（ メッシュGNDノイズ対策仕様 ）</em>
   <br>
   <br>
 </p>
@@ -133,6 +135,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/11/09**: v1.0.6 回路図・基板レイアウト例の修正 SPI用パスコン追加、メッシュGNDをマイコン系とアンプ系に分離
 - **2026/11/08**: v1.0.5 外部SPI音源フォルダの統合 「湘南電車」と「新幹線」の音源フォルダを一つに合体統合
 - **2026/10/21**: v1.0.4 新版の回路図・基板レイアウト例を追加更新 作業中案内を削除
 - **2026/10/21**: v1.0.3 `orgel1_4_261018/orgel_TRAIN_F002A_16/main.c及びcnf.bat`を改修 ピン割り当て変更
