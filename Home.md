@@ -105,7 +105,7 @@ Welcome to the PUYA_orgel_TRAIN_F002A_16 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/184ab437-0c69-4061-bc1a-40c6b9b40ef2" />
+<img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (1)" src="https://github.com/user-attachments/assets/04ee844a-c3e8-42e6-890d-734845b7e6c3" />
   <br>
 <img width="60%" alt="PUYA_orgel_TRAIN_F002A_16 (2)" src="https://github.com/user-attachments/assets/1c56d5f7-295b-44f7-9325-66b143c270de" />
   <br>
